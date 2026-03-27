@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.bat
+*.sh
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.bat
+*.sh
+# Assets agora serão incluídos.
+# Se houver outros arquivos de build ou log, adicione aqui
